@@ -1,0 +1,18 @@
+Assignment 5 Reflection
+
+Throughout this assignment, I learned how to use functions to make my Python programs more organized and easier to understand. One of the challenges I encountered was separating the calculations from the main function and making sure the correct values were passed between functions. I solved this by using parameters and return statements.
+
+Another challenge was validating user input and making sure the program continued running when an invalid value was entered. I addressed this by using conditional statements, while loops, and the walrus operator. I also used the upper() method to allow the user to enter either uppercase or lowercase letters in the temperature conversion program.
+
+Techniques applied from Lecture 5:
+
+- Defining and calling functions
+- Passing arguments and using parameters
+- Returning values from functions
+- Using global constants and local variables
+- Creating menu-driven applications
+- Validating user input
+- Using the walrus operator
+- Organizing programs using the main() function
+
+Overall, this assignment helped me better understand modular programming and how breaking a program into smaller functions makes it easier to read, test, and troubleshoot. These techniques will be useful when developing larger and more complex programs in the future.
