@@ -1,0 +1,8 @@
+
+Question 1:
+
+Both while-loops and for-loops can be used to generate consecutive Celsius-to-Fahrenheit conversions. However, a for-loop is more suitable in this context because the program is working with a predetermined range of temperatures. A for-loop automatically increments the temperature, while a while-loop requires manual initialization, condition checking, and incrementing. Using a for-loop makes the code simpler and reduces the possibility of an infinite loop.
+
+Question 2:
+
+A for-loop is more suitable when searching a text file because it can automatically iterate through each line until the target temperature is found or the end of the file is reached. A while-loop requires additional statements to read each line and check whether the end of the file has been reached. A for-loop makes the searching process simpler and easier to understand.
